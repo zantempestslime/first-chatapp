@@ -1,0 +1,32 @@
+@font-face {
+    font-family: "ScienceGothic";
+    src: url("../FrontAssets/scifitestfont.ttf") format("truetype");
+    font-weight: 100 900;
+    font-style: normal;
+}
+
+.acscififtbtn {
+    font-family: "ScienceGothic";
+}
+
+@font-face {
+    font-family: "ScienceCursive";
+    src: url("../FrontAssets/EduNSWACTCursive-VariableFont_wght.ttf") format("truetype");
+    font-weight: 100 900;
+    font-style: normal;
+}
+
+.accursiveftbtn {
+    font-family: "ScienceCursive";
+}
+
+@font-face {
+    font-family: "ScienceCartoony";
+    src: url("../FrontAssets/sciencecartoony.ttf.ttf") format("truetype");
+    font-weight: 100 900;
+    font-style: normal;
+}
+
+.accartoonybtn {
+    font-family: "ScienceCartoony";
+}

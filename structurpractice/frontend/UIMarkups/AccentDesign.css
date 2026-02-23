@@ -1,0 +1,143 @@
+.navbar:hover {
+    width: 12vw;
+    height: 102vh;
+    box-shadow: 5px 5px 15px 3px rgba(19, 19, 19, 0.5);
+}
+
+.area:hover {
+    box-shadow: 5px 5px 15px 3px rgba(19, 19, 19, 0.5);
+    height: 102vh;
+    width: 92vw;
+}
+
+
+.chatarea:hover, .profilearea:hover, .settingarea:hover {
+    box-shadow: 5px 5px 15px 3px rgba(19, 19, 19, 0.5) inset;
+    height: 100vh;
+    width: 91vw;
+}
+
+
+.profilebtn:hover, .settingbtn:hover, .chatbtn:hover {
+    width: 8vw;
+     box-shadow: 5px 5px 15px 3px rgba(19, 19, 19, 0.5);
+}
+
+.profilebtn:active, .settingbtn:active, .chatbtn:active {
+    width: 5vw;
+}
+
+.textbox:hover {
+    width: 45vw;
+    height: 7vh;
+}
+.textbox:active {
+    width: 40vw;
+    height: 6vh;
+}
+.sendbtn:hover, .addbtn:hover {
+    width: 3vw;
+}
+.sendbtn:active, .addbtn:active {
+    width: 2vw;
+}
+
+.textsegment:hover {
+    width: 60vw;
+    box-shadow: 5px 5px 15px 3px rgba(19, 19, 19, 0.5) ;
+}
+.contactsegment:hover {
+    width: 33vw;
+    box-shadow: 5px 5px 15px 3px rgba(19, 19, 19, 0.5) inset;
+}
+
+.profilesegment:hover {
+    width: 33vw;
+    height: 98vh;
+    box-shadow: 5px 5px 15px 3px rgba(19, 19, 19, 0.5) ;
+}
+
+.personalizesegment:hover, .linkssegment:hover {
+    width: 59vw;
+    height: 48vh;
+    box-shadow: 5px 5px 15px 3px rgba(19, 19, 19, 0.5);
+}
+
+.profilewrapper:hover {
+    box-shadow: 5px 5px 15px 3px rgba(19, 19, 19, 0.5);
+    width: 13vw;
+}
+.userprofileimg:hover {
+    width: 12vw;
+}
+
+.profilewrapper:active {
+    box-shadow: 5px 5px 15px 3px rgba(19, 19, 19, 0.5);
+    width: 12vw;
+}
+.userprofileimg:active {
+    width: 11vw;
+}
+
+.abtmeinput:hover {
+    transform: scale(1.05); 
+    box-shadow: 5px 5px 15px 3px rgba(19, 19, 19, 0.3);
+    z-index: 10; 
+}
+
+.accountseg:hover, .dataseg:hover, .privacyseg:hover {
+    width: 30vw;
+    height: 98vh;
+    box-shadow: 5px 5px 15px 3px rgba(19, 19, 19, 0.5) inset;
+}
+
+.accentclrseg:hover, .accentftseg:hover, .clrmodeseg:hover {
+    height: 33vh;
+    width: 54vw;
+} 
+
+.currentseg:hover {
+    width: 57vw;
+    height: 45vh;
+}
+
+.addlinkbtn:hover {
+    width: 2vw;
+}
+
+.addlinkbtn:active {
+    width: 1.6vw;
+}
+
+.privcarousell:hover, .datacarousell:hover, .acccarousell:hover {
+    height: 84vh;
+    width: 28vw;
+}
+
+.accolorbtn:hover {
+    width: 3vw;
+}
+.accolorbtn:active {
+    width: 2vw;
+}
+
+.callbtn:hover {
+    width: 2vw;
+}
+.callimg:hover {
+    width: 1.7vw;
+}
+
+.cprofileimg:hover {
+    width: 2.5vw;
+}
+
+.acfontcarousel > *:hover {
+    width: 30vw;
+    height: 7vh;
+}
+
+.mode-option:hover {
+    width: 14vw;
+    height: 6vh;
+}
